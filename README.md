@@ -19,6 +19,6 @@ It execute the _"Update documents"_ task using the bonita java API.
 mvn exec:java@update-docs
 ```
 
-## Related project
+## Related projects
 - [UI Builder Frontend](https://github.com/Yvens-Belaston/Loan_Request_Client)
 - [Server with bonita Studio](https://github.com/Yvens-Belaston/Loan_Request_Server)
